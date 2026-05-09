@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<style>
+.MenuItem {
+    background-color: lightblue;
+    color: black;
+    padding: 10px;
+    margin: 5px;
+}
+.CompareColumn {
+    display: flex;
+    flex-direction: column;
+}
+.Reserved {
+    background-color: lightgray;
+    color: black;
+    padding: 10px;
+    margin: 5px;
+}
+.Special {
+    background-color: aquamarine;
+    color: black;
+    padding: 10px;
+    margin: 5px;
+    position: relative;
+    
+}
+</style>
+
+</head>
+
+<body>
+    <h1>Tastybites</h1>
+   <h2>static positioning</h2>
+   <p> element sits in normal flow, one after another, top to bottom</p>
+   <div class="MenuItem">Pizza--AED 25</div>
+    <div class="MenuItem">Burger--AED 20</div>
+    <div class="MenuItem">Sandwich--AED 15</div>
+    <h2>relative positioning</h2>
+    <p> element is positioned relative to its normal position. It can be moved using top, right, bottom, left properties. The space for the element is still reserved in the normal flow.</p>
+    <div class="MenuItem">Pizza--AED 25</div>
+    <div class="MenuItem" style="background-color: aquamarine; color: black">Chef's Special</div> <div class="MenuItem">Burger--AED 20</div>
+    <div class="MenuItem">Sandwich--AED 15</div>
+    <div class="CompareColumn">
+        <p>With Position: Relative; left: 40px;</p>
+    <div class="MenuItem">Pizza--AED 25</div>
+    <div class="Reserved">original reserved</div>
+    <div class="Special">Chef's Special</div>
+    <div class="MenuItem">Sandwich--AED 15</div>
+    </div> 
+</div>
+</body>
+
+</html>
